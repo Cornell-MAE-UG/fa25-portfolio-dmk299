@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Pressure, Transparency, and Silence: An Ethical Analysis of the Boeing 737 MAX"
-subtitle: "Part of Engineering Ethics Class"
+subtitle: "Part of an Engineering Ethics Class"
 date: 2026-12-11
 image: /assets/images/boeing-737-max.png
 tags: [Ethics]
