@@ -5,6 +5,7 @@ subtitle: "Part of Fluids and Heat Transfer Laboratory"
 date: 2026-12-14
 image: /assets/images/Wind_Turbine_Blade_CAD.png
 tags: [Design, Analysis]
+permalink: /projects/fluids-and-heat-transfer-laboratory/
 ---
 
 ### Summary
